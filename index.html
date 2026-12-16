@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05130c">
+<meta name="robots" content="index, follow">
+<title>Yalynky Shop — литі штучні ялинки | Новорічний настрій у вашому домі</title>
+<meta name="description" content="Литі штучні ялинки преміум-якості. Доставка по всій Україні, оплата за реквізитами, гарантія 24 місяці, повернення 14 днів.">
+<link rel="canonical" href="https://yalynka.in.ua/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yalynky Shop">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://yalynka.in.ua/">
+<meta property="og:title" content="Yalynky Shop — литі штучні ялинки преміум-якості">
+<meta property="og:description" content="Литі штучні ялинки преміум-якості. Доставка Новою поштою по Україні, оплата за реквізитами, гарантія 24 місяці, повернення 14 днів.">
+<meta property="og:image" content="https://yalynka.in.ua/img/w/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yalynky Shop — литі штучні ялинки">
+<meta name="twitter:description" content="Доставка по всій Україні, оплата за реквізитами, гарантія 24 місяці, повернення 14 днів.">
+<meta name="twitter:image" content="https://yalynka.in.ua/img/w/hero.webp">
+<link rel="icon" type="image/webp" href="img/w/logo.webp">
+<link rel="apple-touch-icon" href="img/w/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/w/logo.webp">
+<link rel="preload" as="image" href="img/w/hero.webp" media="(min-width: 821px)">
+<link rel="preload" as="image" href="img/w/hero-m.webp" media="(max-width: 820px)">
+<link rel="stylesheet" href="css/style.css?v=20261215">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Store",
+      "name": "Yalynky Shop",
+      "url": "https://yalynka.in.ua/",
+      "image": "https://yalynka.in.ua/img/w/hero.webp",
+      "logo": "https://yalynka.in.ua/img/w/logo.webp",
+      "telephone": "+380681139262",
+      "priceRange": "₴₴",
+      "areaServed": "UA",
+      "openingHours": "Mo-Su 08:00-22:00",
+      "description": "Литі штучні ялинки преміум-якості з доставкою по всій Україні та оплатою за реквізитами."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Як швидко ви доставляєте?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Відправляємо Новою поштою в день замовлення або наступного дня. Доставка по Україні займає 1–3 дні." }
+        },
+        {
+          "@type": "Question",
+          "name": "Як можна оплатити замовлення?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Оплатити замовлення можна за реквізитами. Менеджер надішле реквізити та уточнить усі деталі під час підтвердження замовлення." }
+        },
+        {
+          "@type": "Question",
+          "name": "Що таке лита ялинка?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Гілки литої ялинки виготовлені методом лиття PE-пластику у форми справжньої хвої. Тому вони об'ємні, м'які та максимально природні на вигляд." }
+        },
+        {
+          "@type": "Question",
+          "name": "Яка гарантія та чи можна повернути?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Офіційна гарантія — 24 місяці. Обмін та повернення протягом 14 днів, якщо ялинка не підійшла." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="js/i18n.js?v=20261215" defer></script>
+<script src="js/tree.js?v=20261215" defer></script>
+<script src="js/main.js?v=20261215" defer></script>
+<script src="js/cart.js?v=20261215" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip_link">Перейти до вмісту</a>
+
+<div id="pre" aria-hidden="true"><div><div class="pre-logo"><img src="img/w/logo.webp" alt=""></div><div class="pre-txt">YALYNKY SHOP</div></div></div>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button type="button" id="music" data-i18n-aria="music" aria-label="Святкова мелодія" aria-pressed="false" title="Святкова мелодія">🔔</button>
+
+<a class="wa" id="wa" href="https://wa.me/380681139262" target="_blank" rel="noopener" data-i18n-aria="wa_tip" aria-label="Напишіть нам у WhatsApp">
+  <span class="wa-ring"></span><span class="wa-ring r2"></span>
+  <span class="wa-btn"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
+  <svg class="wa-hat" viewBox="0 0 90 64" aria-hidden="true">
+    <defs><linearGradient id="hatG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4a5c"/><stop offset=".55" stop-color="#d42a3e"/><stop offset="1" stop-color="#8e0f24"/></linearGradient></defs>
+    <path d="M12 46 C16 24 32 8 54 8 C68 8 77 17 79 30 C73 23 66 22 61 26 C53 32 57 42 59 46 Z" fill="url(#hatG)"/>
+    <path d="M28 22 C36 13 47 11 55 12" stroke="rgba(255,255,255,.35)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="79" cy="33" r="8" fill="#fff"/><circle cx="76.5" cy="30.5" r="2.6" fill="#fff" opacity=".9"/><circle cx="79" cy="33" r="8" fill="none" stroke="#e8e8e8" stroke-width="1.2"/>
+    <rect x="5" y="42" width="62" height="15" rx="7.5" fill="#fff"/><rect x="5" y="42" width="62" height="15" rx="7.5" fill="none" stroke="#e6e6e6" stroke-width="1.2"/>
+    <path d="M12 47 h48" stroke="#f1f1f1" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <span class="wa-tip" data-i18n="wa_tip">Напишіть нам у WhatsApp</span>
+</a>
+
+<div class="topbar"><span class="tb-full" data-i18n-html="tb_full">🎄 Новорічна акція: знижки <b>до −42%</b> на всі литі ялинки · <b>Доставка по всій Україні</b></span><span class="tb-short" data-i18n-html="tb_short">🎄 Знижки <b>до −42%</b> · Доставка по Україні</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="img/w/logo.webp" alt="Yalynky Shop" width="54" height="54"><div><b>YALYNKY</b><small>SHOP</small></div></a>
+    <nav class="menu" id="menu" data-i18n-aria="menu" aria-label="Меню">
+      <div class="lang lang-m" role="group" data-i18n-aria="lang" aria-label="Мова"><button type="button" data-lang="uk">UA</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div>
+      <a href="#catalog" data-i18n="nav1">Каталог</a><a href="#colors" data-i18n="nav2">Кольори</a><a href="#shop" data-i18n="nav3">Ялинки</a><a href="#why" data-i18n="nav4">Про нас</a><a href="#faq" data-i18n="nav5">Доставка</a><a href="#contact" data-i18n="nav6">Контакти</a>
+    </nav>
+    <div class="hactions">
+      <a class="phone" href="tel:+380681139262">+38 (068) 113-92-62</a>
+      <div class="lang lang-d" role="group" data-i18n-aria="lang" aria-label="Мова"><button type="button" data-lang="uk">UA</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div>
+      <button type="button" class="cart" id="cartBtn" data-i18n-aria="cart_open" aria-label="Відкрити кошик" title="Кошик"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.6 3H21l-2.2 8.5H7.4L4.3 2H1V0h4.9l.6 2Z"/></svg><i id="cartN" class="zero">0</i></button>
+      <button type="button" class="burger" id="burger" data-i18n-aria="menu" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="garland" id="garland" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="h-top">
+      <div class="eyebrow rv" data-i18n="hero_eyebrow">❄ Сезон 2026 / 2027 ❄</div>
+      <h1 id="h1" data-i18n-html="hero_h1">Новорічний настрій <span class="hl">у вашому домі</span></h1>
+    </div>
+    <div class="stage rv" id="stage">
+      <div class="floor" aria-hidden="true"></div>
+      <canvas id="tree" aria-hidden="true"></canvas>
+      <div class="drag-hint" id="dragHint" data-i18n="drag">⟲ потягніть, щоб покрутити</div>
+      <button type="button" class="light-btn" id="lightBtn" data-i18n="light_on" aria-pressed="false">✨ Запалити гірлянду</button>
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 128 128"><defs><path id="cp" d="M64,64 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/></defs><text><textPath href="#cp" data-i18n="seal">YALYNKY SHOP ❄ НОВОРІЧНИЙ НАСТРІЙ ❄</textPath></text></svg><img src="img/w/logo.webp" alt=""></div>
+    </div>
+    <div class="h-bot">
+      <p class="lead rv" data-i18n="hero_lead">Литі штучні ялинки преміум-якості — пишні, як справжні, та служать понад 10 років. Від класичних зелених до засніжених та блакитних.</p>
+      <div class="hero-btns rv">
+        <a href="#shop" class="btn btn-red" data-i18n="hero_btn1">Обрати ялинку</a>
+        <a href="#contact" class="btn btn-ghost" data-i18n="hero_btn2">Консультація</a>
+      </div>
+      <div class="hero-stats rv">
+        <div><b data-count="12000">0</b><span data-i18n="st1">щасливих родин</span></div>
+        <div><b data-count="24">0</b><span data-i18n="st2">місяці гарантії</span></div>
+        <div><b data-count="12">0</b><span data-i18n="st3">моделей ялинок</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" aria-hidden="true"><div class="marquee"><div class="mq-track" id="mq"></div></div></div>
+
+<section class="countdown">
+  <div class="wrap cd">
+    <div><div class="eyebrow" id="cdEyebrow" data-i18n="cd_eyebrow">До Нового року залишилось</div><h3 id="cdTitle" data-i18n="cd_title">Встигніть отримати ялинку вчасно</h3></div>
+    <div class="cd-boxes">
+      <div class="cd-box"><b id="cdD">00</b><span data-i18n="cd_d">днів</span></div>
+      <div class="cd-box"><b id="cdH">00</b><span data-i18n="cd_h">годин</span></div>
+      <div class="cd-box"><b id="cdM">00</b><span data-i18n="cd_m">хвилин</span></div>
+      <div class="cd-box"><b id="cdS">00</b><span data-i18n="cd_s">секунд</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="trust scroller">
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h5l3 3v3h-8"/><circle cx="5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><b data-i18n="tr1b">Доставка по Україні</b><span data-i18n="tr1s">Нова пошта, 1–3 дні</span></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><b data-i18n="tr2b">Оплата за реквізитами</b><span data-i18n="tr2s">Безпечно та прозоро</span></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/></svg><b data-i18n="tr3b">100% литі</b><span data-i18n="tr3s">Литий PE</span></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg><b data-i18n="tr4b">Гарантія 24 міс.</b><span data-i18n="tr4s">Офіційна гарантія</span></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg><b data-i18n="tr5b">Обмін і повернення</b><span data-i18n="tr5s">14 днів</span></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><b data-i18n="tr6b">Від 10 років</b><span data-i18n="tr6s">Термін служби</span></div>
+  </div>
+</section>
+
+<section class="sec" id="catalog">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="eyebrow" data-i18n="cat_eyebrow">Каталог</div><h2 data-i18n-html="cat_h2">Оберіть <span class="hl">свою ялинку</span></h2><div class="divider" aria-hidden="true">❄</div></div>
+    <div class="cats scroller">
+      <a href="#shop" class="cat rv" data-f="all"><img src="img/w/dec-green.webp" data-i18n-alt="alt_cat1" alt="Класична лита зелена ялинка" loading="lazy"><h3 data-i18n="c1h">Литі класичні</h3><p data-i18n="c1p">Класика, яка завжди в тренді</p><ul><li data-i18n="c1a">Ручне формування ярусів</li><li data-i18n="c1b">Контроль форми крони</li><li data-i18n="c1c">Від Slim до пишних</li></ul><span class="more"><span data-i18n="more">Переглянути</span> <i aria-hidden="true">→</i></span></a>
+      <a href="#shop" class="cat rv" data-f="all"><img src="img/w/kov-blue2.webp" data-i18n-alt="alt_cat2" alt="Лита блакитна ялинка на шарнірах" loading="lazy"><h3 data-i18n="c2h">На шарнірах</h3><p data-i18n="c2p">Зручність збирання</p><ul><li data-i18n="c2a">Шарнірна система Umbrella</li><li data-i18n="c2b">Яруси розкриваються самі</li><li data-i18n="c2c">Мінімум розправлення</li></ul><span class="more"><span data-i18n="more">Переглянути</span> <i aria-hidden="true">→</i></span></a>
+      <a href="#shop" class="cat rv" data-f="tall"><img src="img/w/dec-santa.webp" data-i18n-alt="alt_cat3" alt="Висотна лита ялинка «Санта»" loading="lazy"><h3 data-i18n="c3h">Висотні</h3><p data-i18n="c3p">Для великих просторів</p><ul><li data-i18n="c3a">Металевий каркас</li><li data-i18n="c3b">Висота від 3 до 5 м</li><li data-i18n="c3c">Для залів та високих стель</li></ul><span class="more"><span data-i18n="more">Переглянути</span> <i aria-hidden="true">→</i></span></a>
+      <a href="#shop" class="cat rv" data-f="pot"><img src="img/w/pot-snow.webp" data-i18n-alt="alt_cat4" alt="Засніжена ялинка у горщику" loading="lazy"><h3 data-i18n="c4h">У горщиках</h3><p data-i18n="c4p">Стиль та мобільність</p><ul><li data-i18n="c4a">Готова композиція</li><li data-i18n="c4b">Компактні 70 і 110 см</li><li data-i18n="c4c">Ідеальний подарунок</li></ul><span class="more"><span data-i18n="more">Переглянути</span> <i aria-hidden="true">→</i></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="colors" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="eyebrow" data-i18n="col_eyebrow">Відтінки</div><h2 data-i18n-html="col_h2">Ялинка під <span class="hl">ваш інтер'єр</span></h2><div class="divider" aria-hidden="true">❄</div></div>
+    <div class="colors">
+      <button type="button" class="color rv" data-f="green"><div class="ring"><img src="img/w/c-green.webp" data-i18n-alt="alt_col1" alt="Гілочка зеленої литої ялинки" loading="lazy"></div><h3 data-i18n="col1h">Зелені</h3><p data-i18n="col1p">Класичний колір природи</p></button>
+      <button type="button" class="color rv" data-f="blue"><div class="ring"><img src="img/w/c-blue.webp" data-i18n-alt="alt_col2" alt="Гілочка блакитної литої ялинки" loading="lazy"></div><h3 data-i18n="col2h">Блакитні</h3><p data-i18n="col2p">Ніжний відтінок зими</p></button>
+      <button type="button" class="color rv" data-f="snow"><div class="ring"><img src="img/w/c-snow.webp" data-i18n-alt="alt_col3" alt="Гілочка засніженої литої ялинки" loading="lazy"></div><h3 data-i18n="col3h">Засніжені</h3><p data-i18n="col3p">Ефект засніжених гілок</p></button>
+      <button type="button" class="color rv" data-f="all"><div class="ring"><img src="img/w/c-two.webp" data-i18n-alt="alt_col4" alt="Гілочка з поєднанням зеленого та блакитного відтінків" loading="lazy"></div><h3 data-i18n="col4h">Усі відтінки</h3><p data-i18n="col4p">Переглянути весь каталог</p></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="shop" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="eyebrow" data-i18n="shop_eyebrow">Хіти сезону</div><h2 data-i18n-html="shop_h2">Популярні <span class="hl">ялинки</span></h2><p data-i18n="shop_p">Оберіть висоту — ціна оновиться миттєво</p><div class="divider" aria-hidden="true">❄</div></div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" class="tab on" data-f="all" data-i18n="tab_all">Усі</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="green" data-i18n="tab_green">Зелені</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="blue" data-i18n="tab_blue">Блакитні</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="snow" data-i18n="tab_snow">Засніжені</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="tall" data-i18n="tab_tall">Висотні</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="pot" data-i18n="tab_pot">У горщиках</button>
+      <button type="button" role="tab" aria-selected="false" class="tab" data-f="fav" data-i18n="tab_fav">Обране</button>
+    </div>
+    <div class="products" id="products"></div>
+    <div class="empty-shop" id="favEmpty" hidden>
+      <div class="empty-ico" aria-hidden="true">♡</div>
+      <h4 data-i18n="fav_empty_h">В обраному поки порожньо</h4>
+      <p data-i18n="fav_empty_p">Натискайте на сердечко на картках ялинок, щоб зберегти улюблені моделі.</p>
+      <button type="button" class="btn btn-red" id="favShowAll" data-i18n="fav_show_all">Показати всі ялинки</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="banner rv">
+    <div class="eyebrow" data-i18n="ban_eyebrow">Новорічна пропозиція</div>
+    <h2 data-i18n-html="ban_h2">Ялинка + гірлянда <span class="hl">у подарунок</span></h2>
+    <p data-i18n="ban_p">При замовленні ялинки від 2,1 м — тепла LED-гірлянда на 300 вогників безкоштовно. Кількість подарунків обмежена.</p>
+    <a href="#contact" class="btn btn-red" data-i18n="ban_btn">Отримати подарунок 🎁</a>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap why">
+    <div class="why-img rv"><img src="img/w/dec-snow.webp" data-i18n-alt="alt_why" alt="Засніжена лита ялинка преміум-якості в інтер’єрі" loading="lazy"><div class="tag" data-i18n-html="why_tag"><b>10+</b>років служби</div></div>
+    <div class="rv">
+      <div class="eyebrow" data-i18n="why_eyebrow">Чому Yalynky Shop</div>
+      <h2 data-i18n-html="why_h2">Ялинка, яку <span class="hl">не відрізнити</span> від живої</h2>
+      <p style="color:var(--muted)" data-i18n="why_p">Кожна гілочка відлита з якісного PE-пластику за формою справжньої хвої. Не осипається, не потребує догляду і щороку дарує ту саму святкову магію.</p>
+      <div class="why-list">
+        <div><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V8M12 8c0-3 2-5 5-6-1 3-2 5-5 6zM12 12c0-3-2-5-5-6 1 3 2 5 5 6zM12 16c0-3 2-5 5-6-1 3-2 5-5 6z"/></svg></em><p><b data-i18n="w1b">Литий PE — як жива</b><span data-i18n="w1s">Об'ємна хвоя, натуральний колір і текстура</span></p></div>
+        <div><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/></svg></em><p><b data-i18n="w2b">Безпечні матеріали</b><span data-i18n="w2s">Не підтримують горіння, без запаху</span></p></div>
+        <div><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></em><p><b data-i18n="w3b">Збирається за 5 хвилин</b><span data-i18n="w3s">Надійна металева підставка в комплекті</span></p></div>
+        <div><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h5l3 3v3h-8"/><circle cx="5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></em><p><b data-i18n="w4b">Швидка доставка</b><span data-i18n="w4s">1–3 дні по всій Україні Новою поштою</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="eyebrow" data-i18n="rev_eyebrow">Відгуки</div><h2 data-i18n-html="rev_h2">Нам довіряють <span class="hl">покупці</span></h2><div class="divider" aria-hidden="true">❄</div></div>
+    <div class="reviews scroller">
+      <div class="rev rv"><div class="stars" aria-label="5/5">★★★★★</div><p data-i18n="r1p">Ялинка неймовірна! Гості не повірили, що вона штучна. Доставили за два дні, все акуратно запаковано.</p><b data-i18n="r1n">Олена</b><span data-i18n="r1s">Київ · «Ковалівська» 2,1 м</span></div>
+      <div class="rev rv"><div class="stars" aria-label="5/5">★★★★★</div><p data-i18n="r2p">Взяли засніжену — виглядає як з різдвяної листівки. Діти в захваті, а ми — від якості.</p><b data-i18n="r2n">Андрій</b><span data-i18n="r2s">Львів · «Версаль» 1,8 м</span></div>
+      <div class="rev rv"><div class="stars" aria-label="5/5">★★★★★</div><p data-i18n="r3p">Замовляли висотну для офісу. Допомогли з вибором, привезли вчасно. Рекомендую!</p><b data-i18n="r3n">Марія</b><span data-i18n="r3s">Одеса · висотна 4 м</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="eyebrow" data-i18n="faq_eyebrow">Питання</div><h2 data-i18n-html="faq_h2">Доставка та <span class="hl">оплата</span></h2><div class="divider" aria-hidden="true">❄</div></div>
+    <div class="faq">
+      <div class="q rv"><button type="button" aria-expanded="false" aria-controls="faq-a-1" data-i18n="q1">Як швидко ви доставляєте?</button><div class="a" id="faq-a-1"><p data-i18n="a1">Відправляємо Новою поштою в день замовлення або наступного дня. Доставка по Україні займає 1–3 дні.</p></div></div>
+      <div class="q rv"><button type="button" aria-expanded="false" aria-controls="faq-a-2" data-i18n="q2">Як можна оплатити замовлення?</button><div class="a" id="faq-a-2"><p data-i18n="a2">Оплатити замовлення можна за реквізитами. Менеджер надішле реквізити та уточнить усі деталі під час підтвердження замовлення.</p></div></div>
+      <div class="q rv"><button type="button" aria-expanded="false" aria-controls="faq-a-3" data-i18n="q3">Що таке лита ялинка?</button><div class="a" id="faq-a-3"><p data-i18n="a3">Гілки литої ялинки виготовлені методом лиття PE-пластику у форми справжньої хвої. Тому вони об'ємні, м'які та максимально природні на вигляд.</p></div></div>
+      <div class="q rv"><button type="button" aria-expanded="false" aria-controls="faq-a-4" data-i18n="q4">Яка гарантія та чи можна повернути?</button><div class="a" id="faq-a-4"><p data-i18n="a4">Офіційна гарантія — 24 місяці. Обмін та повернення протягом 14 днів, якщо ялинка не підійшла.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="contact">
+  <div class="contact rv">
+    <div>
+      <div class="eyebrow" data-i18n="ct_eyebrow">Зв'язок з нами</div>
+      <h2 data-i18n-html="ct_h2">Допоможемо <span class="hl">обрати ялинку</span></h2>
+      <p data-i18n="ct_p">Залиште номер — ми передзвонимо за 15 хвилин та підберемо ідеальну ялинку під ваш простір. Щодня з 08:00 до 22:00.</p>
+      <div class="socials">
+        <a href="tel:+380681139262" data-i18n="ct_call">Зателефонувати</a>
+        <a href="https://wa.me/380681139262" target="_blank" rel="noopener" class="wa-link">WhatsApp</a>
+        <a href="https://t.me/+380681139262" target="_blank" rel="noopener">Telegram</a>
+        <a href="viber://chat?number=%2B380681139262">Viber</a>
+      </div>
+    </div>
+    <div>
+      <form id="form" novalidate>
+        <div class="fld"><input id="cName" name="name" required data-i18n-ph="ct_name" placeholder="Ваше ім'я" autocomplete="name"><span class="msg"></span></div>
+        <div class="fld"><input id="cPhone" name="phone" required type="tel" inputmode="tel" placeholder="+38 (0XX) XXX-XX-XX" autocomplete="tel"><span class="msg"></span></div>
+        <select id="cInterest" name="interest"><option data-i18n="ct_o1">Цікавить: зелена ялинка</option><option data-i18n="ct_o2">Блакитна ялинка</option><option data-i18n="ct_o3">Засніжена ялинка</option><option data-i18n="ct_o4">Висотна ялинка</option><option data-i18n="ct_o5">Ялинка у горщику</option></select>
+        <button type="submit" class="btn btn-red" data-i18n="ct_btn">Передзвоніть мені</button>
+      </form>
+      <div class="ok" id="ok">
+        <div data-i18n-html="ct_ok">🎄 Дякуємо!<br>Заявку збережено — ми скоро зв’яжемося</div>
+        <div class="ok-actions">
+          <a id="okWa" class="btn btn-red" href="https://wa.me/380681139262" target="_blank" rel="noopener" data-i18n="ct_ok_wa">Написати у WhatsApp</a>
+          <button type="button" class="btn btn-ghost" id="okAgain" data-i18n="ct_ok_again">Надіслати ще заявку</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="#" class="brand"><img src="img/w/logo.webp" alt="Yalynky Shop" width="54" height="54" loading="lazy"><div><b>YALYNKY</b><small>SHOP</small></div></a><p style="color:var(--muted);font-size:.88rem;margin-top:16px" data-i18n="f_desc">Литі штучні ялинки преміум-якості. Гарантія 24 місяці, доставка по всій Україні, повернення 14 днів.</p></div>
+      <div><h4 data-i18n="f_cat">Каталог</h4><ul><li><a href="#shop" data-i18n="f_c1">Литі ялинки</a></li><li><a href="#shop" data-i18n="f_c2">На шарнірах</a></li><li><a href="#shop" data-i18n="f_c3">У горщиках</a></li><li><a href="#shop" data-i18n="f_c4">Висотні</a></li></ul></div>
+      <div><h4 data-i18n="f_info">Інформація</h4><ul><li><a href="#why" data-i18n="f_i1">Про нас</a></li><li><a href="#faq" data-i18n="f_i2">Доставка та оплата</a></li><li><a href="#faq" data-i18n="f_i3">Гарантія та повернення</a></li><li><button type="button" class="link-btn" id="offerBtn" data-i18n="f_i4">Публічна оферта</button></li></ul></div>
+      <div><h4 data-i18n="f_contacts">Контакти</h4><ul><li><a href="tel:+380681139262">+38 (068) 113-92-62</a></li><li><a href="https://wa.me/380681139262" target="_blank" rel="noopener" class="wa-link">WhatsApp</a></li><li data-i18n="f_hours">Щодня 08:00 — 22:00</li><li data-i18n="f_country">Україна</li></ul></div>
+    </div>
+    <div class="copy" data-i18n="copy">© 2026 Yalynky Shop — новорічний настрій у вашому домі ♡</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="cart-ov" id="cartOv"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle" aria-hidden="true">
+  <div class="dr-grab" id="drGrab">
+    <div class="dr-handle"></div>
+    <div class="dr-head"><div><h3 id="drTitle" data-i18n="cart_title">Ваш кошик</h3><span id="drCount"></span></div><button type="button" class="dr-x" id="drClose" data-i18n-aria="close" aria-label="Закрити">×</button></div>
+  </div>
+  <div class="dr-body" id="drBody">
+    <div class="view on" id="vCart">
+      <div class="gift" id="gift" hidden></div>
+      <div class="items" id="items"></div>
+      <div class="empty" id="empty">
+        <div class="empty-ico" aria-hidden="true">🎄</div>
+        <h4 data-i18n="empty_h">Кошик поки порожній</h4>
+        <p data-i18n="empty_p">Оберіть ялинку своєї мрії — ми доставимо її по всій Україні.</p>
+      </div>
+    </div>
+    <div class="view" id="vCheck">
+      <form id="orderForm" novalidate>
+        <h4 class="f-title" data-i18n="o_contacts">Контактні дані</h4>
+        <div class="fld"><label for="oName" data-i18n="o_name_l">Ім’я та прізвище</label><input id="oName" name="name" autocomplete="name" data-i18n-ph="o_name_ph" placeholder="Олена Коваль"><span class="msg"></span></div>
+        <div class="fld"><label for="oPhone" data-i18n="o_phone_l">Телефон</label><input id="oPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 (0XX) XXX-XX-XX"><span class="msg"></span></div>
+        <h4 class="f-title" data-i18n="o_delivery">Доставка Новою поштою</h4>
+        <div class="fld"><label for="oCity" data-i18n="o_city_l">Місто</label><input id="oCity" name="city" autocomplete="address-level2" data-i18n-ph="o_city_ph" placeholder="Київ"><span class="msg"></span></div>
+        <div class="fld"><label for="oBranch" data-i18n="o_branch_l">Відділення або поштомат</label><input id="oBranch" name="branch" data-i18n-ph="o_branch_ph" placeholder="Відділення №12"><span class="msg"></span></div>
+        <h4 class="f-title" data-i18n="o_pay">Оплата</h4>
+        <div class="pay-card">
+          <input type="hidden" name="pay" value="bank_transfer">
+          <span class="pay-check" aria-hidden="true">✓</span>
+          <div><b data-i18n="pay1">Оплата за реквізитами</b><small data-i18n="pay1s">Реквізити надішле менеджер після підтвердження замовлення</small></div>
+        </div>
+        <div class="fld"><label for="oComment" data-i18n="o_comment_l">Коментар (необов’язково)</label><textarea id="oComment" name="comment" rows="2" data-i18n-ph="o_comment_ph" placeholder="Зручний час для дзвінка…"></textarea></div>
+      </form>
+    </div>
+    <div class="view" id="vDone">
+      <div class="done">
+        <div class="done-ico" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-15"/></svg></div>
+        <h4><span data-i18n="done_thanks">Дякуємо</span>, <span id="doneName"></span>!</h4>
+        <p><span data-i18n="done_order">Замовлення</span> <b id="doneId"></b> <span data-i18n="done_sum">на суму</span> <b id="doneTotal"></b> <span data-i18n="done_acc">оформлено.</span></p>
+        <p class="done-pay"><span data-i18n="done_pay_l">Оплата:</span> <b id="donePay" data-i18n="pay1">Оплата за реквізитами</b></p>
+        <p data-i18n="done_call">Надішліть деталі замовлення менеджеру у WhatsApp для швидшого підтвердження або зачекайте на дзвінок. 🎄</p>
+        <div class="done-actions">
+          <a id="doneWa" class="btn btn-red wide" href="https://wa.me/380681139262" target="_blank" rel="noopener" data-i18n="done_wa">Надіслати у WhatsApp</a>
+          <button type="button" class="btn btn-ghost wide" id="doneCopy" data-i18n="done_copy">Скопіювати номер</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dr-foot" id="drFoot"></div>
+</aside>
+
+<div class="modal-ov" id="offerOv"></div>
+<div class="modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerTitle" aria-hidden="true">
+  <div class="dr-head">
+    <h3 id="offerTitle" data-i18n="offer_title">Умови продажу (публічна оферта)</h3>
+    <button type="button" class="dr-x" id="offerClose" data-i18n-aria="close" aria-label="Закрити">×</button>
+  </div>
+  <div class="modal-body" data-i18n-html="offer_body"></div>
+</div>
+</body>
+</html>
