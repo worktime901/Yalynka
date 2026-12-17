@@ -247,7 +247,7 @@ window.I18N = (function () {
       'pn_kov-green': '“Kovalivska”', 'pn_fin-green': '“Finnish”', 'pn_vid-green': '“Viennese”', pn_santa: '“Santa”',
       'pn_kov-blue': '“Kovalivska”', 'pn_fin-blue': '“Finnish” Emerald', 'pn_lap-blue': '“Lapland”', 'pn_kov2-blue': '“Kovalivska-2”',
       'pn_ver-snow': '“Versailles”', 'pn_kov-snow': '“Kovalivska”', 'pn_bel-snow': '“Belgian Forest”', 'pn_pot-snow': '“Versailles” potted',
-      hint_hover: '✨ hover to see it decorated', hint_touch: '✨ tap to see it decorated',
+      hint_hover: '✨ click to enlarge', hint_touch: '✨ tap to enlarge',
       buy: 'Buy', added: '✓ Added', new: 'New', fav: 'Add to favourites', fav_rm: 'Remove from favourites', alt: 'Moulded Christmas tree', wrap_txt: '✓ Added to cart',
       toast_in: 'added to cart', toast_open: 'Open', items_forms: 'item|items',
       gift_ok: 'Congratulations! <b>A 300-light LED garland</b> is your gift', gift_hint: 'Add a tree from <b>2.1 m</b> and get a garland as a gift',

@@ -109,6 +109,76 @@
   }
   renderProducts();
 
+  /* ================= LIGHTBOX (повноекранний перегляд фото) ================= */
+  const lbBox = $('#lightbox'), lbOv = $('#lbOv'), lbImg = $('#lbImg'), lbCap = $('#lbCap'),
+    lbX = $('#lbClose'), lbPrev = $('#lbPrev'), lbNext = $('#lbNext'), lbDots = $('#lbDots');
+  let lbGallery = [], lbIdx = 0, lbLastFocus = null;
+  function lbShow() {
+    if (!lbGallery.length) return;
+    const it = lbGallery[lbIdx];
+    lbImg.src = it.src; lbImg.alt = it.alt || '';
+    lbCap.textContent = lbGallery.length > 1 ? `${it.cap} · ${lbIdx + 1} / ${lbGallery.length}` : it.cap;
+    lbPrev.hidden = lbNext.hidden = lbGallery.length < 2;
+    lbDots.hidden = lbGallery.length < 2;
+    [...lbDots.children].forEach((d, i) => {
+      d.classList.toggle('on', i === lbIdx);
+      d.setAttribute('aria-current', i === lbIdx ? 'true' : 'false');
+    });
+  }
+  function openLightbox(gallery, idx) {
+    if (!lbBox || !gallery.length) return;
+    lbGallery = gallery; lbIdx = idx || 0; lbLastFocus = document.activeElement;
+    lbDots.innerHTML = '';
+    gallery.forEach((_, i) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'lb-dot' + (i === lbIdx ? ' on' : '');
+      b.setAttribute('aria-label', `${i + 1} / ${gallery.length}`);
+      b.addEventListener('click', e => { e.stopPropagation(); lbIdx = i; lbShow(); });
+      lbDots.appendChild(b);
+    });
+    lbShow();
+    lbBox.classList.add('open'); lbOv.classList.add('open');
+    lbBox.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('lock');
+    setTimeout(() => lbX && lbX.focus({ preventScroll: true }), 40);
+  }
+  function closeLightbox() {
+    if (!lbBox || !lbBox.classList.contains('open')) return;
+    lbBox.classList.remove('open'); lbOv.classList.remove('open');
+    lbBox.setAttribute('aria-hidden', 'true');
+    const dr = $('#drawer');
+    if (!dr || !dr.classList.contains('open')) document.documentElement.classList.remove('lock');
+    lbLastFocus && lbLastFocus.focus && lbLastFocus.focus({ preventScroll: true });
+  }
+  function lbStep(d) {
+    if (lbGallery.length < 2) return;
+    lbIdx = (lbIdx + d + lbGallery.length) % lbGallery.length;
+    lbShow();
+  }
+  if (lbBox) {
+    lbX.addEventListener('click', closeLightbox);
+    lbOv.addEventListener('click', closeLightbox);
+    lbBox.addEventListener('click', e => { if (e.target === lbBox) closeLightbox(); });
+    lbPrev.addEventListener('click', e => { e.stopPropagation(); lbStep(-1); });
+    lbNext.addEventListener('click', e => { e.stopPropagation(); lbStep(1); });
+    addEventListener('keydown', e => {
+      if (!lbBox.classList.contains('open')) return;
+      if (e.key === 'Escape') { closeLightbox(); return; }
+      if (e.key === 'ArrowLeft') { lbStep(-1); return; }
+      if (e.key === 'ArrowRight') { lbStep(1); return; }
+      if (e.key === 'Tab') {
+        const list = [lbX, lbPrev, lbNext, ...lbDots.children].filter(el => el && !el.hidden && el.offsetParent !== null);
+        if (!list.length) return;
+        const first = list[0], last = list[list.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    /* велике фото в розділі «Чому ми» — теж у повний екран */
+    $$('.why-img img').forEach(im => im.addEventListener('click', () =>
+      openLightbox([{ src: im.currentSrc || im.src, alt: im.alt || '', cap: im.alt || '' }], 0)));
+  }
+
   function selectSize(card, s) {
     const p = P[card.dataset.i];
     if (!p || !Object.prototype.hasOwnProperty.call(p.s, s)) return;
@@ -144,8 +214,12 @@
       burst(e.clientX, e.clientY, 18, true);
     } else if (t.closest('.buy')) {
       window.YS && YS.buy && YS.buy(card, e);
-    } else if (!canHover && t.closest('.p-img')) {
-      card.classList.toggle('alt-on');
+    } else if (t.closest('.p-img')) {
+      const wrapImgs = $$('img', t.closest('.p-img'));
+      const gallery = wrapImgs.map(im => ({ src: im.currentSrc || im.src, alt: im.alt || `${name(p)} — ${clr(p)}`, cap: im.alt || `${name(p)} — ${clr(p)}` }));
+      const altIm = wrapImgs[1];
+      const start = altIm && parseFloat(getComputedStyle(altIm).opacity) > .5 ? 1 : 0;
+      openLightbox(gallery, start);
     }
   });
 
@@ -424,7 +498,7 @@
     else { FP = []; fxRun = false; fc.clearRect(0, 0, fx.width, fx.height); }
   }
   addEventListener('click', e => {
-    if (e.target.closest('input,select,textarea,label,.sizes,.fav,.buy,#music,.light-btn,#burger,#cartBtn,.drawer,.cart-ov,.toast,.lang,.wa,.modal,.modal-ov')) return;
+    if (e.target.closest('input,select,textarea,label,.sizes,.fav,.buy,.p-img,.why-img,#music,.light-btn,#burger,#cartBtn,.drawer,.cart-ov,.toast,.lang,.wa,.modal,.modal-ov,.lb,.lb-ov')) return;
     burst(e.clientX, e.clientY, isPhoneNow() ? 18 : 32);
   });
   if (canHover && !reduce) {
@@ -491,15 +565,15 @@
   });
 
   /* ================= LIGHT BUTTON ================= */
-  const lb = $('#lightBtn'); let lit = false;
+  const lightBtnEl = $('#lightBtn'); let lit = false;
   const lightTxt = () => {
-    lb.textContent = T(lit ? 'light_off' : 'light_on');
-    lb.setAttribute('aria-pressed', String(lit));
+    lightBtnEl.textContent = T(lit ? 'light_off' : 'light_on');
+    lightBtnEl.setAttribute('aria-pressed', String(lit));
   };
   lightTxt();
-  lb.addEventListener('click', () => {
+  lightBtnEl.addEventListener('click', () => {
     lit = !lit; window.YTree && window.YTree.setLit(lit);
-    lb.classList.toggle('on', lit); lightTxt();
+    lightBtnEl.classList.toggle('on', lit); lightTxt();
     const r = $('#stage').getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height * .12, isPhoneNow() ? 50 : 100);
   });
 
